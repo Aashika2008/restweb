@@ -827,7 +827,8 @@ body {
 ## OUTPUT:
 <img width="1038" height="487" alt="Screenshot 2026-12-04 113541" src="https://github.com/user-attachments/assets/ca6cafa0-0931-4923-8788-5c83fef6f37a" />
 <img width="1027" height="561" alt="Screenshot 2026-12-04 113559" src="https://github.com/user-attachments/assets/8f29411a-b791-4f10-881a-815ce59ced51" />
-<img width="1041" height="442" alt="Screenshot 2026-12-04 113619" src="https://github.com/user-attachments/assets/9dd126ee-b9f9-4a5c-bfa5-3862b9b628d1" />
+<img width="1041" height="429" alt="image" src="https://github.com/user-attachments/assets/447b51e2-70c4-4aad-8081-3171be9348ea" />
+
 <img width="1035" height="486" alt="Screenshot 2026-12-04 113720" src="https://github.com/user-attachments/assets/89aa9846-9326-472b-8a00-a89622ea2e82" />
 
 
